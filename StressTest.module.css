@@ -1,0 +1,7 @@
+.stressTestContainer { max-width: 800px; margin: 2rem auto; padding: 2rem; background: #fff; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,.1); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.stressTestContainer p { margin: 1rem 0 .4rem; font-weight: 500; }
+.header { text-align: center; color: #0077b6; margin-bottom: 1.5rem; }
+.select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; }
+.submitButton { display: block; margin: 1.5rem auto 1rem; padding: 12px 24px; background: #0077b6; color: #fff; border: 0; border-radius: 8px; font-size: 1rem; cursor: pointer; }
+.submitButton:hover { background: #005f87; }
+.score, .analysis { text-align: center; color: #023e8a; }
